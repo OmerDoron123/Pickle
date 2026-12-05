@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f7f7;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  color: #d61f1f;
+  margin-bottom: 16px;
+}
+
+/* ===== כפתורים ===== */
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.filter-btn {
+  padding: 6px 14px;
+  border: 1px solid #d61f1f;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #d61f1f;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.filter-btn:hover {
+  background-color: #fde8e8;
+}
+
+.filter-btn.active {
+  background-color: #d61f1f;
+  color: #fff;
+}
+
+#btn-description {
+  text-align: center;
+  color: #d61f1f;
+  font-size: 16px;
+  margin: 16px 0;
+}
+
+/* ===== כרטיסיות ===== */
+#singer-card-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+.singer-card {
+  width: 260px;
+  padding: 16px;
+  background-color: #fff;
+  border: 1px solid #d61f1f;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.singer-card h2 {
+  margin: 0 0 6px;
+  color: #1f3fd6;
+  font-size: 20px;
+}
+
+.singer-info {
+  margin: 0 0 10px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #555;
+}
+
+.singer-card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.singer-desc {
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: right;
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+}
