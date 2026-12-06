@@ -16,7 +16,6 @@ h1 {
   margin-bottom: 16px;
 }
 
-/* ===== כפתורים ===== */
 .btn-row {
   display: flex;
   flex-wrap: wrap;
@@ -38,7 +37,7 @@ h1 {
   background-color: #fde8e8;
 }
 
-.filter-btn.active {
+.filter-btn[aria-pressed="true"] {
   background-color: #d61f1f;
   color: #fff;
 }
@@ -47,10 +46,10 @@ h1 {
   text-align: center;
   color: #d61f1f;
   font-size: 16px;
+  font-weight: bold;
   margin: 16px 0;
 }
 
-/* ===== כרטיסיות ===== */
 #singer-card-row {
   display: flex;
   flex-wrap: wrap;
@@ -71,11 +70,6 @@ h1 {
   margin: 0 0 6px;
   color: #1f3fd6;
   font-size: 20px;
-}
-
-.singer-card h3 {
-  color: #555;
-  font-size: 13px;
 }
 
 .singer-info {
