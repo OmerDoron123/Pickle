@@ -29,7 +29,7 @@ h1 {
   border: 1px solid #d61f1f;
   border-radius: 6px;
   background-color: #fff;
-  color: #d61f1f;
+  color: #000;
   font-size: 14px;
   cursor: pointer;
 }
@@ -71,6 +71,11 @@ h1 {
   margin: 0 0 6px;
   color: #1f3fd6;
   font-size: 20px;
+}
+
+.singer-card h3 {
+  color: #555;
+  font-size: 13px;
 }
 
 .singer-info {
